@@ -30,6 +30,12 @@ int main(){
     int m = 8;
     int key = 25;
     int low = 0 , high = m-1,i,mid,pos=-1;
+    printf("---before---\n");
+    for(int i=0 ; i<8;i++){
+        printf("%d ",b[i]);
+    }
+
+    printf("\n");
     while(low<=high){
         mid = (low+high)/2;
         if(key == b[mid]){
@@ -50,9 +56,9 @@ int main(){
         m--;
     }
 
-    printf("after deleting element\n");
+    printf("---after---\n");
     for(i=0;i<m;i++){
-        printf("%d\n" ,b[i]);
+        printf("%d " ,b[i]);
     }
 
     return 0;
